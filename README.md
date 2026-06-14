@@ -21,6 +21,18 @@ npm install lumnix
 
 ---
 
+## 🎬 Demos
+
+<div align="center">
+
+**▶ [Watch Explainer Video](https://github.com/moltstudios/lumnix-mcp/releases/download/v1.0.0-demos/lumnix-explainer.mov)** — What Lumnix does in 60 seconds
+
+**▶ [Watch Live Demo](https://github.com/moltstudios/lumnix-mcp/releases/download/v1.0.0-demos/lumnix-demo.mov)** — Real research session
+
+</div>
+
+---
+
 ## Why Lumnix
 
 **The old way:** Subscribe to Jungle Scout for product research ($49/mo), Keepa for price history ($50/mo), some Chrome extension for Alibaba vetting ($20/mo), and a spreadsheet for margin math. Switch between tabs all day. Miss opportunities.
