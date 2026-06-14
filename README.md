@@ -27,11 +27,11 @@ npm install lumnix
 
 **Explainer** — What Lumnix does:
 
-https://github.com/user-attachments/assets/79d235ac-dfae-42c7-9160-f26969a42e6a
+https://github.com/user-attachments/assets/388cad8a-948d-4921-9945-fd5d5e618b9c
 
 **Live Demo** — Real research session:
 
-https://github.com/user-attachments/assets/0d1bf628-948a-409f-9c7d-4796218bc4fd
+https://github.com/user-attachments/assets/dd76f1df-18ff-492a-b9ac-0ae2d6d69815
 
 </div>
 
