@@ -25,9 +25,13 @@ npm install lumnix
 
 <div align="center">
 
-**▶ [Watch Explainer Video](https://github.com/moltstudios/lumnix-mcp/releases/download/v1.0.0-demos/lumnix-explainer.mov)** — What Lumnix does in 60 seconds
+**Explainer** — What Lumnix does:
 
-**▶ [Watch Live Demo](https://github.com/moltstudios/lumnix-mcp/releases/download/v1.0.0-demos/lumnix-demo.mov)** — Real research session
+https://github.com/user-attachments/assets/79d235ac-dfae-42c7-9160-f26969a42e6a
+
+**Live Demo** — Real research session:
+
+https://github.com/user-attachments/assets/0d1bf628-948a-409f-9c7d-4796218bc4fd
 
 </div>
 
